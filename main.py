@@ -21,10 +21,19 @@ def main() -> None:
         action="store_true",
         help="lancer la démo simplifiée dans une interface graphique Kivy",
     )
+    modes.add_argument(
+        "--mvp",
+        action="store_true",
+        help="lancer le MVP en interface terminal",
+    )
     arguments = parser.parse_args()
 
     cafe = Cafe("Le Comptoir des Curieux")
-    if arguments.demo_graphique:
+    if arguments.mvp:
+        from ui.interface_demo import InterfaceDemo
+
+        InterfaceDemo(cafe).lancer()
+    elif arguments.demo_graphique:
         os.environ["KIVY_NO_ARGS"] = "1"
         from ui.interface_demo_kivy import DemoQuizKivyApp
 
