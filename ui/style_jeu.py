@@ -1,8 +1,4 @@
-"""Thème visuel « jeu télé » pour l'interface Kivy du quiz.
 
-Boutons 3D épais, panneaux arrondis, ampoules qui clignotent, palette
-bleu nuit / corail / jaune. À placer à côté du fichier de l'interface.
-"""
 
 import os
 
