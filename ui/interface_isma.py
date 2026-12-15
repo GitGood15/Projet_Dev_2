@@ -1,4 +1,4 @@
-"""Interface graphique Kivy réduite pour une démonstration du quiz (thème « jeu télé »)."""
+
 
 import os
 from datetime import date
@@ -36,7 +36,7 @@ class DemoQuizLayout(BoxLayout):
         self.__construire_interface()
         self.__afficher_accueil()
 
-    # ------------------------------------------------------------------ données
+    
     def __charger_donnees_locales(self) -> None:
         if not os.path.isfile(self.__chemin_local):
             return
@@ -61,7 +61,7 @@ class DemoQuizLayout(BoxLayout):
     def __soiree_active(self) -> SoireeQuiz | None:
         return next((soiree for soiree in self.__cafe.soirees if soiree.en_cours), None)
 
-    # ------------------------------------------------------------------ squelette
+    
     def __construire_interface(self) -> None:
         # --- en-tête : guirlande d'ampoules + titre + badge QUIZ + statut
         entete = Panneau(
@@ -88,7 +88,7 @@ class DemoQuizLayout(BoxLayout):
         entete.add_widget(ligne)
         self.add_widget(entete)
 
-        # --- navigation : gros boutons 3D
+        
         navigation = BoxLayout(size_hint_y=None, height=dp(60), spacing=dp(8))
         for texte, callback in (
             ("Accueil", self.__afficher_accueil),
@@ -104,11 +104,11 @@ class DemoQuizLayout(BoxLayout):
             navigation.add_widget(bouton)
         self.add_widget(navigation)
 
-        # --- zone de contenu
+        
         self.__contenu = Panneau(orientation="vertical", padding=dp(18), spacing=dp(12))
         self.add_widget(self.__contenu)
 
-        # --- bandeau de notification
+        
         self.__bandeau = Panneau(
             size_hint_y=None, height=dp(48), padding=[dp(16), 0, dp(16), 0], rayon=14,
         )
@@ -160,7 +160,7 @@ class DemoQuizLayout(BoxLayout):
             etiquette(titre, "26sp", JAUNE, gras=True, contour=True, size_hint_y=None, height=dp(44))
         )
 
-    # ------------------------------------------------------------------ outils de formulaire
+    
     @staticmethod
     def __champ(placeholder: str, valeur: str = "", numerique: bool = False) -> ChampJeu:
         return ChampJeu(
@@ -206,7 +206,7 @@ class DemoQuizLayout(BoxLayout):
             bouton.couleur_bord = list(VIOLET_BORD)
         return bouton
 
-    # ------------------------------------------------------------------ écrans
+    
     def __afficher_accueil(self) -> None:
         self.__vider_contenu("PARCOURS DE DÉMONSTRATION", "Accueil")
         soiree = self.__soiree_active()
@@ -267,7 +267,7 @@ class DemoQuizLayout(BoxLayout):
 
         bouton.bind(on_press=creer)
         self.__contenu.add_widget(bouton)
-        self.__contenu.add_widget(Widget())  # espace libre : garde le formulaire en haut
+        self.__contenu.add_widget(Widget())  
 
     def __afficher_equipes(self) -> None:
         self.__vider_contenu("INSCRIRE UNE ÉQUIPE", "Équipes")
