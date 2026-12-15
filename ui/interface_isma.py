@@ -15,7 +15,7 @@ from models.cafe import Cafe
 from models.manche import Manche
 from models.soiree_quiz import SoireeQuiz
 
-from ui.style__jeu import (
+from ui.style_jeu import (
     ARGENT, BRONZE, CORAIL, CORAIL_BORD, FOND, GRIS, GRIS_BORD, GRIS_CLAIR, JAUNE, NUIT, OR,
     PANNEAU_BORD, ROUGE, ROUGE_FOND, TEXTE, TEXTE_DOUX, VERT, VERT_FOND, VIOLET, VIOLET_BORD,
     BoutonJeu, ChampJeu, Guirlande, Panneau, Pastille, SelecteurJeu, etiquette,
