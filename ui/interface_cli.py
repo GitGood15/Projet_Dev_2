@@ -163,11 +163,16 @@ class InterfaceCLI:
 			raise ValueError("Une soirée est déjà en cours. Clôturez-la avant d'en créer une autre.")
 		nb_manches = self.__lire_entier("Nombre de manches [6] : ", minimum=1, defaut=6)
 		nb_questions = self.__lire_entier("Questions par manche [8] : ", minimum=1, defaut=8)
-		defaut_mise = 6 if nb_manches >= 6 else 0
-		num_mise = self.__lire_entier("Numéro de la manche à miser (0 = aucune) : ", 0, nb_manches, defaut_mise)
+		defaut_mise = min(6, nb_manches - 1) if nb_manches > 1 else 0
+		num_mise = self.__lire_entier(
+			f"Numéro de la manche à miser (0 = aucune, 1 à {max(1, nb_manches - 1)}) : ",
+			0, max(0, nb_manches - 1), defaut_mise,
+		)
 		soiree = SoireeQuiz.creer_soiree(date.today(), nb_manches, nb_questions)
 		for numero in range(1, nb_manches + 1):
-			soiree.ajouter_manche(Manche(numero, numero == num_mise))
+			soiree.ajouter_manche(
+				Manche(numero, numero == num_mise, est_eclaire=numero == nb_manches)
+			)
 		self.__cafe.ajouter_soiree(soiree)
 		self.__sauvegarder_auto()
 		print(f"[OK] Soirée créée : {nb_manches} manches de {nb_questions} questions.")
@@ -195,6 +200,9 @@ class InterfaceCLI:
 			manche = next((m for m in soiree.manches if m.numero == numero), None)
 			if manche is None:
 				raise ValueError("Cette manche n'existe pas.")
+			if manche.est_eclaire:
+				self.__jouer_manche_eclaire(soiree)
+				return
 			if all(self.__score_deja_saisi(eq, manche) for eq in soiree.equipes):
 				raise ValueError("Les scores de cette manche ont déjà été encodés.")
 			self.__cafe.sauvegarder_etat_temporaire()
@@ -298,7 +306,37 @@ class InterfaceCLI:
 				championnat.reinitialiser_points()
 				self.__sauvegarder_auto()
 				print("[OK] Points de championnat réinitialisés.")
-
+				
+	def __jouer_manche_eclaire(self, soiree: SoireeQuiz) -> None:
+		self.__cafe.sauvegarder_etat_temporaire()
+		manche, qualifies = soiree.preparer_manche_eclaire()
+		self.__sauvegarder_auto()
+		print("\n--- MANCHE ÉCLAIRE ---")
+		for numero, equipe in enumerate(qualifies, start=1):
+			print(f"Buzzer {numero} : {equipe.nom_soiree}")
+		for question in range(1, soiree.nb_questions_par_manche + 1):
+			print(f"\nQuestion {question}/{soiree.nb_questions_par_manche}")
+			bloquees = set()
+			while len(bloquees) < len(qualifies):
+				index = self.__lire_entier(
+					"Buzzer gagnant (1/2/3, ou 0 pour passer) : ", 0, len(qualifies)
+				)
+				if index == 0:
+					break
+				equipe = qualifies[index - 1]
+				if equipe.id in bloquees:
+					print("Cette équipe a déjà répondu faux à cette question.")
+					continue
+				correcte = self.__confirmer(f"Réponse de {equipe.nom_soiree} correcte ?")
+				manche.enregistrer_reponse_eclaire(equipe, correcte)
+				self.__sauvegarder_auto()
+				if correcte:
+					print(f"{equipe.nom_soiree} gagne 2 points.")
+					break
+				bloquees.add(equipe.id)
+				print(f"{equipe.nom_soiree} perd 1 point ; les autres buzzers restent actifs.")
+		self.__afficher_classement(soiree)
+	
 	def __menu_sauvegarde(self) -> None:
 		print("\n--- SAUVEGARDE / RESTAURATION ---")
 		print("1. Sauvegarder sur un support externe")
