@@ -37,3 +37,71 @@ class Partie:
             self.__gagnantes[self.__index].remove(equipe.id)
         else:
             self.__gagnantes[self.__index].add(equipe.id)
+
+
+    def points(self, equipe: Equipe) -> int:
+        total = 0
+        for case in self.__gagnantes:
+            if equipe.id in case:
+                total += 1
+        return total
+
+    def reveler_reponse(self) -> None:
+        self.__reponse_visible = True
+
+    def question_suivante(self) -> None:
+        if self.est_derniere_question:
+            raise ValueError("C'était la dernière question de la manche.")
+        self.__index += 1
+        self.__reponse_visible = False
+
+    def question_precedente(self) -> None:
+        if self.__index == 0:
+            raise ValueError("C'est déjà la première question.")
+        self.__index -= 1
+        self.__reponse_visible = True 
+    
+    
+    def terminer(self) -> None:
+        if self.__manche.scores:
+            raise ValueError("les scores de la manche sont déjà saisis")
+        for equipe in self.__soiree.equipes:
+            self.__soiree.enregistrer_score_equipe(equipe, self.__manche.numero, self.points(equipe))
+
+
+    @staticmethod
+    def prochaine_manche(soiree: SoireeQuiz) -> Manche | None:
+        for manche in soiree.manches:
+            if not manche.scores and not manche.est_a_miser and not manche.est_eclaire:
+                return manche
+        return None
+
+
+    @property
+    def soiree(self) -> SoireeQuiz:
+        return self.__soiree
+
+    @property
+    def manche(self) -> Manche:
+        return self.__manche
+
+    @property
+    def question(self) -> Question:
+        "question en cours de la partie"
+        return self.__manche.questions[self.__index]
+
+    @property
+    def numero_question(self) -> int:
+        return self.__index + 1
+
+    @property
+    def nb_questions(self) -> int:
+        return len(self.__gagnantes)
+
+    @property
+    def reponse_visible(self) -> bool:
+        return self.__reponse_visible
+
+    @property
+    def est_derniere_question(self) -> bool:
+        return self.numero_question == self.nb_questions
