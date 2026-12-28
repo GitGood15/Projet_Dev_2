@@ -102,6 +102,11 @@ class Cafe:
         self.sauvegarder_etat_temporaire()
         self.__questions.append(q)
 
+    def initialiser_banque(self, questions : list) -> None:
+        if self.__questions:
+            raise ValueError("la banque contient déjà des questions")
+        self.__questions.extend(questions)
+
     def supprimer_question(self, id: str) -> None:
         """Supprime une question de la banque en dehors d'une partie."""
         if self.a_soiree_en_cours():
@@ -173,6 +178,7 @@ class Cafe:
                     "id": q.id,
                     "enonce": q.enonce,
                     "reponse": q.reponse,
+                    "choix": q.choix,
                     "theme": q.theme,
                     "niveau_difficulte": q.niveau_difficulte,
                     "derniere_utilisation": (
@@ -257,7 +263,8 @@ class Cafe:
                 theme=q_data.get("theme", "Général"),
                 niveau_difficulte=q_data["niveau_difficulte"],
                 derniere_utilisation=derniere_util,
-                id=q_data.get("id")
+                id=q_data.get("id"),
+                choix=q_data.get("choix")
             )
             nouvelles_questions.append(q)
         questions_par_id = {q.id: q for q in nouvelles_questions}
