@@ -245,7 +245,7 @@ class Pastille(Label):
 
 
 class Guirlande(Widget):
-    """Rangée d'ampoules jaunes et bleues qui clignotent, comme sur un plateau télé."""
+    
 
     def __init__(self, **kwargs):
         kwargs.setdefault("size_hint_y", None)
