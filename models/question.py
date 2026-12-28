@@ -2,8 +2,8 @@ import uuid
 from datetime import date
 
 class Question:
-    def __init__(self, enonce : str, reponse : str, theme : str, niveau_difficulte : int, derniere_utilisation : date = None, id: str = None):
-        if not enonce or not enonce.strip():
+    def __init__(self, enonce : str, reponse : str, theme : str, niveau_difficulte : int, derniere_utilisation : date = None, id: str = None, choix: dict = None):
+        if not enonce or not enonce.strip():    
             raise ValueError("L'énoncé de la question est obligatoire.")
         if not reponse or not reponse.strip():
             raise ValueError("La réponse attendue est obligatoire.")
@@ -16,6 +16,7 @@ class Question:
         self.__theme = theme.strip() if theme else "Général"
         self.__niveau_difficulte = niveau_difficulte
         self.__derniere_utilisation = derniere_utilisation
+        self.__choix = dict(choix or {})
         
     @property
     def id(self) -> str:
@@ -28,7 +29,11 @@ class Question:
     @property
     def reponse(self) -> str:
         return self.__reponse
-
+    
+    @property
+    def choix(self) -> dict:
+        return dict(self.__choix)
+    
     @property
     def theme(self) -> str:
         return self.__theme
