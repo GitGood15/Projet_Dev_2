@@ -409,7 +409,7 @@ class DemoQuizLayout(BoxLayout):
             f"MANCHE {partie.manche.numero} · QUESTION {partie.numero_question}/{partie.nb_questions}", "Jouer"
         )
         self.__contenu.add_widget(
-            etiquette(question.enonce, "24sp", TEXTE, gras=True, size_hint_y=None, height=dp(70))
+            etiquette(question.enonce, "22sp", TEXTE, gras=True, size_hint_y=None, height=dp(56))
         )
         if question.choix:
             self.__contenu.add_widget(self.__grille_choix(question, partie.reponse_visible))
@@ -419,27 +419,25 @@ class DemoQuizLayout(BoxLayout):
             )
 
         if partie.reponse_visible:
-            self.__contenu.add_widget(
-                etiquette("Cliquez sur les équipes qui ont juste :", "17sp", JAUNE, gras=True,
-                          size_hint_y=None, height=dp(26))
-            )
+            self.__notifier("Cliquez sur les équipes qui ont juste.")
             self.__contenu.add_widget(self.__grille_equipes())
         else:
+            self.__notifier("Lisez la question aux équipes.")
             self.__contenu.add_widget(Widget())
         self.__contenu.add_widget(self.__boutons_question())
 
     @staticmethod
     def __grille_choix(question, reponse_visible: bool) -> GridLayout:
         """Les 4 propositions ; la bonne devient verte quand la réponse est affichée."""
-        grille = GridLayout(cols=2, spacing=dp(10), size_hint_y=None, height=dp(114))
+        grille = GridLayout(cols=2, spacing=dp(10), size_hint_y=None, height=dp(92))
         for lettre, texte in question.choix.items():
             bonne = reponse_visible and texte == question.reponse
             case = Panneau(
-                padding=[dp(16), dp(4), dp(16), dp(4)], rayon=14,
+                padding=[dp(16), 0, dp(16), 0], rayon=14,
                 couleur_fond=list(VERT_FOND if bonne else NUIT),
                 couleur_bord=list(VERT if bonne else PANNEAU_BORD),
             )
-            case.add_widget(etiquette(f"{lettre.upper()}.  {texte}", "18sp", TEXTE, gras=bonne, halign="left"))
+            case.add_widget(etiquette(f"{lettre.upper()}.  {texte}", "15sp", TEXTE, gras=bonne, halign="left"))
             grille.add_widget(case)
         return grille
 
@@ -447,7 +445,7 @@ class DemoQuizLayout(BoxLayout):
         """Un bouton par équipe : vert = bonne réponse."""
         partie = self.__partie
         scroll = ScrollView()
-        grille = GridLayout(cols=3, spacing=dp(10), size_hint_y=None)
+        grille = GridLayout(cols=4, spacing=dp(8), size_hint_y=None)
         grille.bind(minimum_height=grille.setter("height"))
 
         def peindre(bouton: BoutonJeu, equipe) -> None:
@@ -461,7 +459,7 @@ class DemoQuizLayout(BoxLayout):
             peindre(bouton, equipe)
 
         for equipe in partie.soiree.equipes:
-            bouton = BoutonJeu(size_hint_y=None, height=dp(50), shorten=True)
+            bouton = BoutonJeu(size_hint_y=None, height=dp(44), shorten=True)
             peindre(bouton, equipe)
             bouton.bind(on_press=lambda b, e=equipe: cliquer(b, e))
             grille.add_widget(bouton)
