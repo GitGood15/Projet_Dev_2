@@ -1,3 +1,6 @@
+from kivy.config import Config
+Config.set("input", "mouse", "mouse,disable_multitouch")
+
 from models.cafe import Cafe
 from ui.interface_isma import DemoQuizKivyApp
 

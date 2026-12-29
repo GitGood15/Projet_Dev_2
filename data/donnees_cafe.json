@@ -18,9 +18,1604 @@
       "points_soirees": [
         20
       ]
+    },
+    {
+      "id": "69b064e4-5675-4c71-a945-9348610a14a0",
+      "nom": "aa",
+      "prenom": "aa",
+      "telephone": "",
+      "points_soirees": [
+        20
+      ]
+    },
+    {
+      "id": "04b09232-9ff7-4aae-9c90-a30d5d5f17cf",
+      "nom": "BB",
+      "prenom": "BB",
+      "telephone": "",
+      "points_soirees": [
+        18
+      ]
+    },
+    {
+      "id": "9ae09885-9ac6-489f-93e3-02e06a7e0a9e",
+      "nom": "aaa",
+      "prenom": "aaa",
+      "telephone": "",
+      "points_soirees": [
+        16
+      ]
+    },
+    {
+      "id": "313e0004-80f6-4663-8aaf-ba991892e843",
+      "nom": "BB",
+      "prenom": "bbb",
+      "telephone": "",
+      "points_soirees": [
+        14
+      ]
+    },
+    {
+      "id": "e30af9fd-fb12-4845-8c95-1c7140e4958a",
+      "nom": "gildas",
+      "prenom": "gildas",
+      "telephone": "",
+      "points_soirees": [
+        20
+      ]
+    },
+    {
+      "id": "3be849a5-261e-4ee3-abe8-5f428d614927",
+      "nom": "isma",
+      "prenom": "isma",
+      "telephone": "",
+      "points_soirees": [
+        18
+      ]
     }
   ],
-  "questions": [],
+  "questions": [
+    {
+      "id": "6117ffda-e2de-48be-9355-66e843e2cdf2",
+      "enonce": "Quelle est la capitale du Japon ?",
+      "reponse": "Tokyo",
+      "choix": {
+        "a": "Séoul",
+        "b": "Tokyo",
+        "c": "Pékin",
+        "d": "Bangkok"
+      },
+      "theme": "Géographie",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "bbc0e83b-0c01-4983-a862-fbd707df5acb",
+      "enonce": "Quel océan borde la côte ouest de l’Afrique ?",
+      "reponse": "Océan Atlantique",
+      "choix": {
+        "a": "Océan Indien",
+        "b": "Océan Arctique",
+        "c": "Océan Atlantique",
+        "d": "Océan Pacifique"
+      },
+      "theme": "Géographie",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "aa5c2420-5c14-463c-9e52-e3d1aba18216",
+      "enonce": "Dans quel pays se trouve la ville de Kyoto ?",
+      "reponse": "Japon",
+      "choix": {
+        "a": "Chine",
+        "b": "Japon",
+        "c": "Thaïlande",
+        "d": "Corée du Sud"
+      },
+      "theme": "Géographie",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "98925847-a1c4-4925-bdd7-c7b9edaaceef",
+      "enonce": "Quel est le plus long fleuve d’Europe ?",
+      "reponse": "La Volga",
+      "choix": {
+        "a": "Le Danube",
+        "b": "Le Rhin",
+        "c": "La Volga",
+        "d": "La Seine"
+      },
+      "theme": "Géographie",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": "2026-12-29"
+    },
+    {
+      "id": "088de9ff-c157-4cf6-aca1-e65b3afa4e65",
+      "enonce": "Quel pays a pour capitale Ottawa ?",
+      "reponse": "Canada",
+      "choix": {
+        "a": "Australie",
+        "b": "Canada",
+        "c": "Irlande",
+        "d": "Nouvelle-Zélande"
+      },
+      "theme": "Géographie",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "4149a78d-e1d6-4d3d-aa01-b8f8d36bc5f3",
+      "enonce": "Sur quel continent se trouve le désert du Sahara ?",
+      "reponse": "Afrique",
+      "choix": {
+        "a": "Asie",
+        "b": "Afrique",
+        "c": "Amérique du Sud",
+        "d": "Océanie"
+      },
+      "theme": "Géographie",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "da75e544-b1f5-4656-b0d1-a10f94bc6bc0",
+      "enonce": "Quelle chaîne de montagnes sépare en partie la France et l’Espagne ?",
+      "reponse": "Les Pyrénées",
+      "choix": {
+        "a": "Les Alpes",
+        "b": "Les Carpates",
+        "c": "Les Pyrénées",
+        "d": "Les Apennins"
+      },
+      "theme": "Géographie",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "385f4001-8759-4d96-9bf1-66bf086d33f7",
+      "enonce": "Quel est le plus grand pays du monde par superficie ?",
+      "reponse": "Russie",
+      "choix": {
+        "a": "Canada",
+        "b": "Chine",
+        "c": "États-Unis",
+        "d": "Russie"
+      },
+      "theme": "Géographie",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "cfd5b5a0-b202-4ecb-9859-72edbbddafd4",
+      "enonce": "Quelle mer borde notamment la Jordanie et Israël à l’est ?",
+      "reponse": "Mer Morte",
+      "choix": {
+        "a": "Mer Rouge",
+        "b": "Mer Morte",
+        "c": "Mer Noire",
+        "d": "Mer Caspienne"
+      },
+      "theme": "Géographie",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "e227ee14-d9ec-4f75-8d74-0c032d509707",
+      "enonce": "Quelle est la capitale du Maroc ?",
+      "reponse": "Rabat",
+      "choix": {
+        "a": "Casablanca",
+        "b": "Marrakech",
+        "c": "Rabat",
+        "d": "Fès"
+      },
+      "theme": "Géographie",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "9c46d022-19f9-447b-aa58-a0a0279213f6",
+      "enonce": "Quel gaz les plantes absorbent-elles principalement pour la photosynthèse ?",
+      "reponse": "Dioxyde de carbone",
+      "choix": {
+        "a": "Oxygène",
+        "b": "Azote",
+        "c": "Dioxyde de carbone",
+        "d": "Hydrogène"
+      },
+      "theme": "Sciences",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "492354e4-0387-4742-8f7a-a2189e9662d2",
+      "enonce": "Combien de chromosomes possède normalement une cellule humaine somatique ?",
+      "reponse": "46",
+      "choix": {
+        "a": "23",
+        "b": "46",
+        "c": "44",
+        "d": "48"
+      },
+      "theme": "Sciences",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "df223cbf-3129-4932-a79d-871b5a9c984d",
+      "enonce": "Quelle planète est surnommée la planète rouge ?",
+      "reponse": "Mars",
+      "choix": {
+        "a": "Vénus",
+        "b": "Mars",
+        "c": "Jupiter",
+        "d": "Mercure"
+      },
+      "theme": "Sciences",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "e1370c34-ee4b-4b1f-b480-7573b189c77a",
+      "enonce": "Quel organe pompe le sang dans le corps humain ?",
+      "reponse": "Le cœur",
+      "choix": {
+        "a": "Le foie",
+        "b": "Le cerveau",
+        "c": "Le cœur",
+        "d": "Les reins"
+      },
+      "theme": "Sciences",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "33f4fa23-c373-4faa-a051-b7a8591eb651",
+      "enonce": "À quelle température l’eau bout-elle à pression atmosphérique normale ?",
+      "reponse": "100 °C",
+      "choix": {
+        "a": "50 °C",
+        "b": "90 °C",
+        "c": "100 °C",
+        "d": "120 °C"
+      },
+      "theme": "Sciences",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "1415fc68-0500-4462-83ff-13edea9c31cf",
+      "enonce": "Quelle particule porte une charge électrique négative ?",
+      "reponse": "Électron",
+      "choix": {
+        "a": "Proton",
+        "b": "Neutron",
+        "c": "Électron",
+        "d": "Photon"
+      },
+      "theme": "Sciences",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "a29899ad-f75c-4ff2-8a44-1aa2656d35f0",
+      "enonce": "Quel est le symbole chimique du sodium ?",
+      "reponse": "Na",
+      "choix": {
+        "a": "S",
+        "b": "So",
+        "c": "Na",
+        "d": "N"
+      },
+      "theme": "Sciences",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "b69fca68-d1d9-43f0-bbd4-01c4dce8f7b2",
+      "enonce": "Quel phénomène explique la déviation de la lumière lorsqu’elle passe d’un milieu à un autre ?",
+      "reponse": "Réfraction",
+      "choix": {
+        "a": "Réflexion",
+        "b": "Réfraction",
+        "c": "Diffraction",
+        "d": "Absorption"
+      },
+      "theme": "Sciences",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "fb69a15a-5804-4f9c-b10f-ac8083000f0a",
+      "enonce": "Quel est le rôle principal des globules rouges ?",
+      "reponse": "Transporter l’oxygène",
+      "choix": {
+        "a": "Combattre les infections",
+        "b": "Transporter l’oxygène",
+        "c": "Coaguler le sang",
+        "d": "Produire des hormones"
+      },
+      "theme": "Sciences",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "665fa0a7-2075-4969-abe1-d89e7f1c0426",
+      "enonce": "Quelle unité mesure la fréquence ?",
+      "reponse": "Hertz",
+      "choix": {
+        "a": "Volt",
+        "b": "Hertz",
+        "c": "Watt",
+        "d": "Joule"
+      },
+      "theme": "Sciences",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": "2026-12-29"
+    },
+    {
+      "id": "3f0ec971-faf2-48d4-a5c8-4b8355528781",
+      "enonce": "Quel langage est principalement exécuté par les navigateurs web ?",
+      "reponse": "JavaScript",
+      "choix": {
+        "a": "C",
+        "b": "JavaScript",
+        "c": "SQL",
+        "d": "Bash"
+      },
+      "theme": "Informatique",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "00b0606a-90b0-4902-8a3a-ac8c324f3401",
+      "enonce": "Quelle structure de données fonctionne selon le principe LIFO ?",
+      "reponse": "Pile",
+      "choix": {
+        "a": "File",
+        "b": "Pile",
+        "c": "Arbre",
+        "d": "Graphe"
+      },
+      "theme": "Informatique",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "84f0a509-c24f-4725-95f0-723dfff7147c",
+      "enonce": "Que signifie l’acronyme CPU ?",
+      "reponse": "Central Processing Unit",
+      "choix": {
+        "a": "Central Processing Unit",
+        "b": "Computer Personal Utility",
+        "c": "Core Program Upload",
+        "d": "Central Print Unit"
+      },
+      "theme": "Informatique",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "248a80ba-88ff-4377-914d-ded2967f3bad",
+      "enonce": "Quel protocole est couramment utilisé pour consulter des pages web de manière sécurisée ?",
+      "reponse": "HTTPS",
+      "choix": {
+        "a": "FTP",
+        "b": "HTTP sans chiffrement",
+        "c": "HTTPS",
+        "d": "SMTP"
+      },
+      "theme": "Informatique",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "79ec5ccd-a4f2-4cd6-b4e3-c44845ca764a",
+      "enonce": "En Python, quel symbole permet d’obtenir le reste d’une division ?",
+      "reponse": "%",
+      "choix": {
+        "a": "/",
+        "b": "//",
+        "c": "%",
+        "d": "**"
+      },
+      "theme": "Informatique",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "6683ff45-ebef-471a-a95b-a6a04a840c57",
+      "enonce": "Quelle est la complexité moyenne d’une recherche dans une table de hachage bien dimensionnée ?",
+      "reponse": "O(1)",
+      "choix": {
+        "a": "O(1)",
+        "b": "O(log n)",
+        "c": "O(n)",
+        "d": "O(n²)"
+      },
+      "theme": "Informatique",
+      "niveau_difficulte": 3,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "ad67d198-8bc4-4b67-aca2-bbc3efc5f4d2",
+      "enonce": "À quoi sert principalement Git ?",
+      "reponse": "Gérer les versions du code",
+      "choix": {
+        "a": "Créer des bases de données",
+        "b": "Gérer les versions du code",
+        "c": "Compiler du matériel",
+        "d": "Héberger des sites web"
+      },
+      "theme": "Informatique",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "98e56ec6-b82d-43e4-a889-66776d337972",
+      "enonce": "Quel type de base de données organise généralement les données en tables reliées ?",
+      "reponse": "Base relationnelle",
+      "choix": {
+        "a": "Base relationnelle",
+        "b": "Base orientée documents",
+        "c": "Base clé-valeur",
+        "d": "Base graphe uniquement"
+      },
+      "theme": "Informatique",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": "2026-12-29"
+    },
+    {
+      "id": "84bbefe9-1da8-454e-9e67-3e7a2821dcff",
+      "enonce": "Que renvoie len([4, 7, 9]) en Python ?",
+      "reponse": "3",
+      "choix": {
+        "a": "2",
+        "b": "3",
+        "c": "4",
+        "d": "9"
+      },
+      "theme": "Informatique",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "887473c9-c4ba-496f-ad15-c30f0741d4e9",
+      "enonce": "Quel mécanisme permet à plusieurs processus de partager le temps du processeur ?",
+      "reponse": "Multitâche",
+      "choix": {
+        "a": "Multitâche",
+        "b": "Compression",
+        "c": "Réplication",
+        "d": "Chiffrement"
+      },
+      "theme": "Informatique",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "8a0d4c31-a91b-4450-9636-5f0884c3f43e",
+      "enonce": "Qui a écrit Les Misérables ?",
+      "reponse": "Victor Hugo",
+      "choix": {
+        "a": "Émile Zola",
+        "b": "Victor Hugo",
+        "c": "Gustave Flaubert",
+        "d": "Molière"
+      },
+      "theme": "Littérature",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "4dc08fd1-7c2a-4593-a7a1-09606b5cafa0",
+      "enonce": "Quel écrivain a créé le personnage de Sherlock Holmes ?",
+      "reponse": "Arthur Conan Doyle",
+      "choix": {
+        "a": "Agatha Christie",
+        "b": "Arthur Conan Doyle",
+        "c": "Jules Verne",
+        "d": "Edgar Allan Poe"
+      },
+      "theme": "Littérature",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "f88e8d28-997d-4b68-b77c-81cc45e5e058",
+      "enonce": "Dans quelle œuvre trouve-t-on le personnage de Don Quichotte ?",
+      "reponse": "Don Quichotte",
+      "choix": {
+        "a": "L’Iliade",
+        "b": "Don Quichotte",
+        "c": "Candide",
+        "d": "Le Rouge et le Noir"
+      },
+      "theme": "Littérature",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "8ff0e0d0-4e64-4cfa-9edc-6c534b351e77",
+      "enonce": "Quel mouvement littéraire est associé à Émile Zola ?",
+      "reponse": "Naturalisme",
+      "choix": {
+        "a": "Surréalisme",
+        "b": "Naturalisme",
+        "c": "Symbolisme",
+        "d": "Classicisme"
+      },
+      "theme": "Littérature",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "c7b47a51-e475-4023-aed2-1f3242ebb720",
+      "enonce": "Qui est l’auteur du Petit Prince ?",
+      "reponse": "Antoine de Saint-Exupéry",
+      "choix": {
+        "a": "Antoine de Saint-Exupéry",
+        "b": "Albert Camus",
+        "c": "Marcel Proust",
+        "d": "Jean de La Fontaine"
+      },
+      "theme": "Littérature",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "93a3fc81-a5e2-4f39-8a5b-3d7fe169fc01",
+      "enonce": "Quel poète a écrit Les Fleurs du mal ?",
+      "reponse": "Charles Baudelaire",
+      "choix": {
+        "a": "Paul Verlaine",
+        "b": "Arthur Rimbaud",
+        "c": "Charles Baudelaire",
+        "d": "Alfred de Musset"
+      },
+      "theme": "Littérature",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": "2026-12-29"
+    },
+    {
+      "id": "d1e7e09e-2179-4ec0-a35b-a9fab362543c",
+      "enonce": "Dans une pièce de théâtre, comment appelle-t-on les indications destinées aux acteurs ?",
+      "reponse": "Didascalies",
+      "choix": {
+        "a": "Répliques",
+        "b": "Didascalies",
+        "c": "Strophes",
+        "d": "Apartés"
+      },
+      "theme": "Littérature",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "e8a5cdc6-8000-4d2b-a327-966fcf9be9f4",
+      "enonce": "Quel roman commence par « Aujourd’hui, maman est morte » ?",
+      "reponse": "L’Étranger",
+      "choix": {
+        "a": "L’Étranger",
+        "b": "Germinal",
+        "c": "Madame Bovary",
+        "d": "La Peste"
+      },
+      "theme": "Littérature",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "ae843f03-e999-47d3-a703-016bb09ec310",
+      "enonce": "Qui a écrit Roméo et Juliette ?",
+      "reponse": "William Shakespeare",
+      "choix": {
+        "a": "William Shakespeare",
+        "b": "Dante Alighieri",
+        "c": "Molière",
+        "d": "Goethe"
+      },
+      "theme": "Littérature",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "379e046d-1e37-41ef-b7f8-5fe098f44d20",
+      "enonce": "Quel genre littéraire raconte généralement des événements imaginaires dans un récit en prose ?",
+      "reponse": "Roman",
+      "choix": {
+        "a": "Roman",
+        "b": "Sonnet",
+        "c": "Ode",
+        "d": "Tragédie lyrique"
+      },
+      "theme": "Littérature",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "05a74e6a-c0ef-4440-a90f-dc9c4c74fb4c",
+      "enonce": "En quelle année débute la Révolution française ?",
+      "reponse": "1789",
+      "choix": {
+        "a": "1776",
+        "b": "1789",
+        "c": "1815",
+        "d": "1848"
+      },
+      "theme": "Histoire",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "3cee1b5d-be9e-4f78-ae85-aa8ea802db88",
+      "enonce": "Quel mur est tombé en 1989, symbolisant la fin de la division de Berlin ?",
+      "reponse": "Mur de Berlin",
+      "choix": {
+        "a": "Mur d’Hadrien",
+        "b": "Mur de Berlin",
+        "c": "Grande Muraille",
+        "d": "Mur des Lamentations"
+      },
+      "theme": "Histoire",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": "2026-12-29"
+    },
+    {
+      "id": "783df2b9-7844-450e-8aa4-ccc3bce9cbae",
+      "enonce": "Qui était le premier empereur romain ?",
+      "reponse": "Auguste",
+      "choix": {
+        "a": "Jules César",
+        "b": "Auguste",
+        "c": "Néron",
+        "d": "Constantin"
+      },
+      "theme": "Histoire",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "6e7e473b-e64b-4575-bd81-4b1ac1791b4c",
+      "enonce": "En quelle année se termine la Seconde Guerre mondiale en Europe ?",
+      "reponse": "1945",
+      "choix": {
+        "a": "1943",
+        "b": "1944",
+        "c": "1945",
+        "d": "1946"
+      },
+      "theme": "Histoire",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "95980d6a-07e0-499d-a461-94c308ad52f4",
+      "enonce": "Quelle civilisation a construit Machu Picchu ?",
+      "reponse": "Inca",
+      "choix": {
+        "a": "Maya",
+        "b": "Aztèque",
+        "c": "Inca",
+        "d": "Olmèque"
+      },
+      "theme": "Histoire",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "0c8e0d30-d4e2-41b9-8681-597bda0c7608",
+      "enonce": "Quel événement déclenche directement la Première Guerre mondiale en 1914 ?",
+      "reponse": "L’assassinat de l’archiduc François-Ferdinand",
+      "choix": {
+        "a": "La crise de Cuba",
+        "b": "L’assassinat de l’archiduc François-Ferdinand",
+        "c": "La révolution russe",
+        "d": "L’invasion de la Pologne"
+      },
+      "theme": "Histoire",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": "2026-12-29"
+    },
+    {
+      "id": "962eface-c389-498f-a223-45dae4a459e0",
+      "enonce": "Quel roi de France était surnommé le Roi-Soleil ?",
+      "reponse": "Louis XIV",
+      "choix": {
+        "a": "Louis XIII",
+        "b": "Louis XIV",
+        "c": "Louis XV",
+        "d": "François Ier"
+      },
+      "theme": "Histoire",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "9bf6c48a-c594-4581-8f26-31d20f7ab0bc",
+      "enonce": "Quel traité met officiellement fin à la Première Guerre mondiale entre l’Allemagne et les Alliés ?",
+      "reponse": "Traité de Versailles",
+      "choix": {
+        "a": "Traité de Rome",
+        "b": "Traité de Versailles",
+        "c": "Traité de Maastricht",
+        "d": "Traité de Tordesillas"
+      },
+      "theme": "Histoire",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "2d01a629-e7b2-48fa-a295-7ba9640ac17f",
+      "enonce": "Quelle cité antique a été ensevelie lors de l’éruption du Vésuve en 79 ?",
+      "reponse": "Pompéi",
+      "choix": {
+        "a": "Athènes",
+        "b": "Pompéi",
+        "c": "Carthage",
+        "d": "Sparte"
+      },
+      "theme": "Histoire",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "67166a1d-ac29-4203-9021-dc91f8c4c0a2",
+      "enonce": "Qui fut le premier humain à marcher sur la Lune ?",
+      "reponse": "Neil Armstrong",
+      "choix": {
+        "a": "Youri Gagarine",
+        "b": "Neil Armstrong",
+        "c": "Buzz Aldrin",
+        "d": "Michael Collins"
+      },
+      "theme": "Histoire",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "961e74ea-b2f2-4b04-9675-fad2ea5b011e",
+      "enonce": "Combien font 15 % de 200 ?",
+      "reponse": "30",
+      "choix": {
+        "a": "15",
+        "b": "20",
+        "c": "30",
+        "d": "40"
+      },
+      "theme": "Mathématiques",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "2022550e-757f-40f6-852e-31cef267accd",
+      "enonce": "Quelle est la valeur de 7² ?",
+      "reponse": "49",
+      "choix": {
+        "a": "14",
+        "b": "42",
+        "c": "49",
+        "d": "56"
+      },
+      "theme": "Mathématiques",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "0c226d25-f002-44b7-b73f-8652add075a8",
+      "enonce": "Quel est le résultat de 3/4 + 1/4 ?",
+      "reponse": "1",
+      "choix": {
+        "a": "1/2",
+        "b": "1",
+        "c": "4/8",
+        "d": "2"
+      },
+      "theme": "Mathématiques",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": "2026-12-29"
+    },
+    {
+      "id": "3daf2840-8848-4f2c-8fdf-e4167fa32ae9",
+      "enonce": "Combien de côtés possède un hexagone ?",
+      "reponse": "6",
+      "choix": {
+        "a": "5",
+        "b": "6",
+        "c": "7",
+        "d": "8"
+      },
+      "theme": "Mathématiques",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "c67337a5-f7d1-4f1a-95d6-048263aac9ee",
+      "enonce": "Quelle est la moyenne de 4, 8 et 12 ?",
+      "reponse": "8",
+      "choix": {
+        "a": "6",
+        "b": "8",
+        "c": "10",
+        "d": "12"
+      },
+      "theme": "Mathématiques",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "27842559-78d9-4f4b-9925-f61761e26439",
+      "enonce": "Si x + 5 = 12, combien vaut x ?",
+      "reponse": "7",
+      "choix": {
+        "a": "5",
+        "b": "6",
+        "c": "7",
+        "d": "17"
+      },
+      "theme": "Mathématiques",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "aa139918-9ed8-42e3-a60d-20a21ab1e5ac",
+      "enonce": "Quelle est l’aire d’un rectangle de longueur 8 cm et de largeur 3 cm ?",
+      "reponse": "24 cm²",
+      "choix": {
+        "a": "11 cm²",
+        "b": "22 cm²",
+        "c": "24 cm²",
+        "d": "48 cm²"
+      },
+      "theme": "Mathématiques",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": "2026-12-29"
+    },
+    {
+      "id": "01527cb7-8327-418e-9e10-26cfb9779b97",
+      "enonce": "Quel nombre est premier ?",
+      "reponse": "29",
+      "choix": {
+        "a": "21",
+        "b": "27",
+        "c": "29",
+        "d": "33"
+      },
+      "theme": "Mathématiques",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "18ef1b2d-55b7-4f24-abf5-c2487b0599b4",
+      "enonce": "Combien vaut 2³ × 2² ?",
+      "reponse": "32",
+      "choix": {
+        "a": "16",
+        "b": "24",
+        "c": "32",
+        "d": "64"
+      },
+      "theme": "Mathématiques",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "3233daad-d67a-4f17-9c56-0e62b8137ef0",
+      "enonce": "Quelle est la probabilité d’obtenir un six en lançant un dé équilibré à six faces ?",
+      "reponse": "1/6",
+      "choix": {
+        "a": "1/2",
+        "b": "1/3",
+        "c": "1/6",
+        "d": "1/12"
+      },
+      "theme": "Mathématiques",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": "2026-12-29"
+    },
+    {
+      "id": "45787e3e-dc9e-41e0-ad1f-36982d7459a2",
+      "enonce": "Quel instrument possède généralement 88 touches ?",
+      "reponse": "Piano",
+      "choix": {
+        "a": "Violon",
+        "b": "Piano",
+        "c": "Flûte",
+        "d": "Guitare"
+      },
+      "theme": "Musique",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "32679da6-6c3b-4560-a388-5e08cef0ce97",
+      "enonce": "Combien de notes différentes compte une gamme chromatique occidentale dans une octave tempérée ?",
+      "reponse": "12",
+      "choix": {
+        "a": "7",
+        "b": "8",
+        "c": "12",
+        "d": "16"
+      },
+      "theme": "Musique",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "68cbb1bd-d896-4687-b8ee-f5f851520307",
+      "enonce": "Quel compositeur a écrit la Neuvième Symphonie avec l’Ode à la joie ?",
+      "reponse": "Beethoven",
+      "choix": {
+        "a": "Mozart",
+        "b": "Beethoven",
+        "c": "Bach",
+        "d": "Chopin"
+      },
+      "theme": "Musique",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "a8b24d7f-ea48-41ec-879b-3deafac07793",
+      "enonce": "Quel instrument appartient à la famille des bois ?",
+      "reponse": "Hautbois",
+      "choix": {
+        "a": "Trompette",
+        "b": "Hautbois",
+        "c": "Trombone",
+        "d": "Cor"
+      },
+      "theme": "Musique",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "6bab8624-fd37-4f49-b00b-6a09f45f2c97",
+      "enonce": "Comment appelle-t-on la vitesse d’exécution d’un morceau ?",
+      "reponse": "Tempo",
+      "choix": {
+        "a": "Timbre",
+        "b": "Tempo",
+        "c": "Tonalité",
+        "d": "Nuance"
+      },
+      "theme": "Musique",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "4d9fb556-e7d5-4f00-b69a-b9d28915b358",
+      "enonce": "Quel artiste est associé à l’album Thriller ?",
+      "reponse": "Michael Jackson",
+      "choix": {
+        "a": "Prince",
+        "b": "Michael Jackson",
+        "c": "David Bowie",
+        "d": "Stevie Wonder"
+      },
+      "theme": "Musique",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "11ec2692-f769-4a0c-aaff-e43aca3206ad",
+      "enonce": "Dans la notation musicale, que signifie le symbole ♯ ?",
+      "reponse": "Dièse",
+      "choix": {
+        "a": "Bémol",
+        "b": "Dièse",
+        "c": "Bécarre",
+        "d": "Silence"
+      },
+      "theme": "Musique",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": "2026-12-29"
+    },
+    {
+      "id": "213dcc70-1827-40fc-a2b3-2afe2a64835d",
+      "enonce": "Quel genre musical est né à La Nouvelle-Orléans au début du XXe siècle ?",
+      "reponse": "Jazz",
+      "choix": {
+        "a": "Flamenco",
+        "b": "Jazz",
+        "c": "Reggae",
+        "d": "Techno"
+      },
+      "theme": "Musique",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "2411943c-05be-46ae-b3dc-81be4be7fa78",
+      "enonce": "Quel instrument se joue généralement avec un archet ?",
+      "reponse": "Violon",
+      "choix": {
+        "a": "Clarinette",
+        "b": "Violon",
+        "c": "Piano",
+        "d": "Saxophone"
+      },
+      "theme": "Musique",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "f7ae1bea-1e78-47c2-84cc-d1fea539953e",
+      "enonce": "Combien de temps dure une mesure en 4/4 si chaque noire vaut un temps ?",
+      "reponse": "4 temps",
+      "choix": {
+        "a": "2 temps",
+        "b": "3 temps",
+        "c": "4 temps",
+        "d": "8 temps"
+      },
+      "theme": "Musique",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "fbb010c7-5553-4629-93bd-10e529758ccb",
+      "enonce": "Quel sport se joue avec un volant ?",
+      "reponse": "Badminton",
+      "choix": {
+        "a": "Tennis",
+        "b": "Badminton",
+        "c": "Squash",
+        "d": "Tennis de table"
+      },
+      "theme": "Sport",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": "2026-12-29"
+    },
+    {
+      "id": "67da720b-e87a-4944-980f-575016d1301a",
+      "enonce": "Combien de joueurs d’une équipe de football sont sur le terrain au début d’un match ?",
+      "reponse": "11",
+      "choix": {
+        "a": "9",
+        "b": "10",
+        "c": "11",
+        "d": "12"
+      },
+      "theme": "Sport",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "8a69b31a-e262-4008-82af-14a075e8a236",
+      "enonce": "Dans quel sport utilise-t-on un tatami ?",
+      "reponse": "Judo",
+      "choix": {
+        "a": "Natation",
+        "b": "Judo",
+        "c": "Cyclisme",
+        "d": "Golf"
+      },
+      "theme": "Sport",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "4fc7b1e0-d957-4bba-86e5-5c4363a9d7d7",
+      "enonce": "Quelle distance officielle mesure un marathon ?",
+      "reponse": "42,195 km",
+      "choix": {
+        "a": "21,097 km",
+        "b": "40 km",
+        "c": "42,195 km",
+        "d": "50 km"
+      },
+      "theme": "Sport",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "99148d34-71a1-407a-bf9f-64914fba359d",
+      "enonce": "Au tennis, que signifie le score « love » ?",
+      "reponse": "Zéro",
+      "choix": {
+        "a": "15 points",
+        "b": "Zéro",
+        "c": "Égalité",
+        "d": "Avantage"
+      },
+      "theme": "Sport",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "2aa7eb87-8c4b-4f2d-9c88-76bef9e7ab44",
+      "enonce": "Combien d’anneaux figurent sur le drapeau olympique ?",
+      "reponse": "5",
+      "choix": {
+        "a": "4",
+        "b": "5",
+        "c": "6",
+        "d": "7"
+      },
+      "theme": "Sport",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "5af69e28-c0cb-4036-a5f2-73ed6a70652c",
+      "enonce": "Quel pays a remporté la Coupe du monde masculine de football 2018 ?",
+      "reponse": "France",
+      "choix": {
+        "a": "Croatie",
+        "b": "Allemagne",
+        "c": "France",
+        "d": "Argentine"
+      },
+      "theme": "Sport",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "1202e1f3-07d1-4513-bf81-5f52b493f67b",
+      "enonce": "Dans quel sport réalise-t-on un « strike » ?",
+      "reponse": "Bowling",
+      "choix": {
+        "a": "Basket-ball",
+        "b": "Bowling",
+        "c": "Rugby",
+        "d": "Hockey"
+      },
+      "theme": "Sport",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "29c1da84-51ea-4377-b2bb-cad76f49a27e",
+      "enonce": "Quelle nage est généralement la plus rapide en compétition ?",
+      "reponse": "Nage libre (crawl)",
+      "choix": {
+        "a": "Brasse",
+        "b": "Dos",
+        "c": "Papillon",
+        "d": "Nage libre (crawl)"
+      },
+      "theme": "Sport",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "068aa345-7ef2-477e-ba4f-9147e71bec46",
+      "enonce": "Combien de points vaut un tir réussi derrière la ligne à trois points au basket ?",
+      "reponse": "3",
+      "choix": {
+        "a": "1",
+        "b": "2",
+        "c": "3",
+        "d": "4"
+      },
+      "theme": "Sport",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "e693aa5a-c0bc-4b2f-9b79-86bb85fc9c9d",
+      "enonce": "Quel peintre a réalisé La Joconde ?",
+      "reponse": "Léonard de Vinci",
+      "choix": {
+        "a": "Michel-Ange",
+        "b": "Léonard de Vinci",
+        "c": "Raphaël",
+        "d": "Caravage"
+      },
+      "theme": "Arts",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "13678002-542f-466f-9335-8f493f406362",
+      "enonce": "À quel mouvement artistique Claude Monet est-il associé ?",
+      "reponse": "Impressionnisme",
+      "choix": {
+        "a": "Cubisme",
+        "b": "Impressionnisme",
+        "c": "Pop art",
+        "d": "Surréalisme"
+      },
+      "theme": "Arts",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "dc8daff8-5d29-466f-88fa-ae1f60c0668d",
+      "enonce": "Quel matériau est traditionnellement utilisé pour réaliser une sculpture en bronze ?",
+      "reponse": "Un alliage de cuivre et d’étain",
+      "choix": {
+        "a": "Papier mâché uniquement",
+        "b": "Un alliage de cuivre et d’étain",
+        "c": "Du verre soufflé",
+        "d": "Du plâtre pur"
+      },
+      "theme": "Arts",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "441c87e2-3d7b-4225-82c6-f764cd7cdf6f",
+      "enonce": "Quel architecte est associé à la Sagrada Família de Barcelone ?",
+      "reponse": "Antoni Gaudí",
+      "choix": {
+        "a": "Frank Lloyd Wright",
+        "b": "Antoni Gaudí",
+        "c": "Le Corbusier",
+        "d": "Zaha Hadid"
+      },
+      "theme": "Arts",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "30c90cf9-c0ce-4ac2-8e2b-aef65a774321",
+      "enonce": "Dans la peinture, quelle couleur obtient-on en mélangeant du bleu et du jaune ?",
+      "reponse": "Vert",
+      "choix": {
+        "a": "Violet",
+        "b": "Orange",
+        "c": "Vert",
+        "d": "Rose"
+      },
+      "theme": "Arts",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "38461579-e181-49db-8a3d-095ff8886922",
+      "enonce": "Quel musée parisien abrite notamment la Joconde ?",
+      "reponse": "Musée du Louvre",
+      "choix": {
+        "a": "Musée d’Orsay",
+        "b": "Centre Pompidou",
+        "c": "Musée du Louvre",
+        "d": "Musée Rodin"
+      },
+      "theme": "Arts",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "f7fa732e-9e79-4247-b595-bbfa33bc8d73",
+      "enonce": "Quel courant artistique est caractérisé par des formes géométriques fragmentées ?",
+      "reponse": "Cubisme",
+      "choix": {
+        "a": "Cubisme",
+        "b": "Romantisme",
+        "c": "Baroque",
+        "d": "Rococo"
+      },
+      "theme": "Arts",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": "2026-12-29"
+    },
+    {
+      "id": "2e07197a-478b-4c46-9821-3a7cc02ddd44",
+      "enonce": "Quel cinéaste a réalisé le film Les Temps modernes ?",
+      "reponse": "Charlie Chaplin",
+      "choix": {
+        "a": "Alfred Hitchcock",
+        "b": "Charlie Chaplin",
+        "c": "Stanley Kubrick",
+        "d": "Akira Kurosawa"
+      },
+      "theme": "Arts",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "dc13e49f-dd0a-40b7-a811-38bfb0f8a269",
+      "enonce": "Comment appelle-t-on le texte qui accompagne une œuvre dans une exposition ?",
+      "reponse": "Cartel",
+      "choix": {
+        "a": "Cartel",
+        "b": "Storyboard",
+        "c": "Scénario",
+        "d": "Partition"
+      },
+      "theme": "Arts",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "ef4c9a33-53eb-4376-bc88-274f5f45f251",
+      "enonce": "Quel procédé photographique permet de figer un mouvement rapide ?",
+      "reponse": "Une vitesse d’obturation élevée",
+      "choix": {
+        "a": "Une vitesse d’obturation élevée",
+        "b": "Une longue exposition",
+        "c": "Une faible résolution",
+        "d": "Un zoom numérique uniquement"
+      },
+      "theme": "Arts",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "ad6c9b7f-10f5-4f91-b23d-97d43f56c889",
+      "enonce": "Quel est le principal gaz responsable de l’effet de serre d’origine humaine en raison de ses émissions importantes ?",
+      "reponse": "Dioxyde de carbone",
+      "choix": {
+        "a": "Hélium",
+        "b": "Dioxyde de carbone",
+        "c": "Néon",
+        "d": "Argon"
+      },
+      "theme": "Environnement",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "c8e52f07-9339-42b6-b562-dc4a030e768a",
+      "enonce": "Quelle énergie est produite par les panneaux photovoltaïques ?",
+      "reponse": "Énergie électrique",
+      "choix": {
+        "a": "Énergie chimique",
+        "b": "Énergie électrique",
+        "c": "Énergie nucléaire",
+        "d": "Énergie mécanique"
+      },
+      "theme": "Environnement",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "9a8bf78f-57d9-46cc-855e-a0baf2253c13",
+      "enonce": "Quel phénomène correspond à la disparition progressive d’une forêt ?",
+      "reponse": "Déforestation",
+      "choix": {
+        "a": "Désertification marine",
+        "b": "Déforestation",
+        "c": "Eutrophisation",
+        "d": "Érosion côtière"
+      },
+      "theme": "Environnement",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": "2026-12-29"
+    },
+    {
+      "id": "0ba749cf-ae0a-4d39-ad5d-1f2898b3cf84",
+      "enonce": "Que signifie le sigle biodiversité ?",
+      "reponse": "Variété du vivant à différents niveaux",
+      "choix": {
+        "a": "Variété du vivant à différents niveaux",
+        "b": "Quantité de pluie annuelle",
+        "c": "Nombre de villes par pays",
+        "d": "Vitesse du vent"
+      },
+      "theme": "Environnement",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": "2026-12-29"
+    },
+    {
+      "id": "d22545a5-7e06-465f-a6f1-29e80a24d0d0",
+      "enonce": "Quelle pratique réduit généralement le gaspillage alimentaire ?",
+      "reponse": "Planifier les repas et conserver correctement les aliments",
+      "choix": {
+        "a": "Acheter sans planifier",
+        "b": "Jeter les restes systématiquement",
+        "c": "Planifier les repas et conserver correctement les aliments",
+        "d": "Laisser les produits périmer"
+      },
+      "theme": "Environnement",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "4ed85012-68b7-4f65-b147-b8e89bd09145",
+      "enonce": "Quel gaz est principalement émis par la combustion incomplète du carbone et peut être mortel ?",
+      "reponse": "Monoxyde de carbone",
+      "choix": {
+        "a": "Monoxyde de carbone",
+        "b": "Oxygène",
+        "c": "Ozone",
+        "d": "Hydrogène"
+      },
+      "theme": "Environnement",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "d0a36c0f-1ab8-40ff-8d17-a2ea17653a5a",
+      "enonce": "Quel organisme est à la base de nombreux réseaux alimentaires aquatiques et produit une grande partie de l’oxygène mondial ?",
+      "reponse": "Le phytoplancton",
+      "choix": {
+        "a": "Le phytoplancton",
+        "b": "Les requins",
+        "c": "Les coraux seuls",
+        "d": "Les méduses"
+      },
+      "theme": "Environnement",
+      "niveau_difficulte": 3,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "d48536b3-fe07-4bb8-a141-a10a52fafd10",
+      "enonce": "Quel principe consiste à transformer des déchets en nouveaux matériaux ou objets ?",
+      "reponse": "Recyclage",
+      "choix": {
+        "a": "Incinération",
+        "b": "Recyclage",
+        "c": "Enfouissement",
+        "d": "Compostage uniquement"
+      },
+      "theme": "Environnement",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "30ff006e-3d5b-499b-8f02-b831a38aad9f",
+      "enonce": "Quel type d’agriculture vise à limiter les intrants chimiques de synthèse et à préserver les écosystèmes ?",
+      "reponse": "Agriculture biologique",
+      "choix": {
+        "a": "Agriculture biologique",
+        "b": "Monoculture intensive",
+        "c": "Agriculture hors-sol exclusivement",
+        "d": "Agriculture minière"
+      },
+      "theme": "Environnement",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "054f5de5-0584-47f1-ae95-aa4fbafb32df",
+      "enonce": "Quelle couche de l’atmosphère contient la majeure partie de l’ozone qui filtre les UV ?",
+      "reponse": "Stratosphère",
+      "choix": {
+        "a": "Troposphère",
+        "b": "Stratosphère",
+        "c": "Mésosphère",
+        "d": "Thermosphère"
+      },
+      "theme": "Environnement",
+      "niveau_difficulte": 3,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "77fd77da-a0e8-44eb-a768-cf94b86934d3",
+      "enonce": "Quel est le rôle principal d’une banque centrale ?",
+      "reponse": "Conduire la politique monétaire",
+      "choix": {
+        "a": "Fixer toutes les dépenses des ménages",
+        "b": "Conduire la politique monétaire",
+        "c": "Gérer les commerces de détail",
+        "d": "Produire les biens industriels"
+      },
+      "theme": "Économie",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": "2026-12-29"
+    },
+    {
+      "id": "8da235de-c834-4234-b70a-1b9f49c3322d",
+      "enonce": "Que mesure généralement le produit intérieur brut (PIB) ?",
+      "reponse": "La valeur des biens et services finaux produits sur un territoire pendant une période",
+      "choix": {
+        "a": "La valeur des biens et services finaux produits sur un territoire pendant une période",
+        "b": "Le patrimoine de chaque habitant",
+        "c": "Le montant des impôts uniquement",
+        "d": "Le nombre total d’entreprises"
+      },
+      "theme": "Économie",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "29cbfcaa-1be1-41b3-9a80-11699cbfb4de",
+      "enonce": "Que se passe-t-il généralement lorsque la demande augmente et que l’offre reste constante ?",
+      "reponse": "Le prix tend à augmenter",
+      "choix": {
+        "a": "Le prix tend à augmenter",
+        "b": "Le prix tend à diminuer",
+        "c": "La production devient nulle",
+        "d": "La monnaie disparaît"
+      },
+      "theme": "Économie",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "e664bc0a-a5fb-4f2d-9b8d-1753c7659799",
+      "enonce": "Qu’est-ce qu’un budget équilibré ?",
+      "reponse": "Les recettes égalent les dépenses",
+      "choix": {
+        "a": "Les dépenses dépassent les recettes",
+        "b": "Les recettes égalent les dépenses",
+        "c": "Il n’y a aucune recette",
+        "d": "Toutes les dépenses sont financées par un emprunt"
+      },
+      "theme": "Économie",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "1c8176ba-c28e-4b4e-a261-6ce26b314a68",
+      "enonce": "Que désigne l’inflation ?",
+      "reponse": "Une hausse générale et durable des prix",
+      "choix": {
+        "a": "Une baisse générale et durable des prix",
+        "b": "Une hausse générale et durable des prix",
+        "c": "Une hausse du chômage uniquement",
+        "d": "Une augmentation de la production agricole uniquement"
+      },
+      "theme": "Économie",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "59838909-5807-42c1-8be7-40c92c090899",
+      "enonce": "Quel est le rôle d’un impôt sur la consommation comme la TVA ?",
+      "reponse": "Taxer certains achats de biens et services",
+      "choix": {
+        "a": "Taxer certains achats de biens et services",
+        "b": "Taxer uniquement les salaires",
+        "c": "Financer uniquement les exportations",
+        "d": "Remplacer la monnaie"
+      },
+      "theme": "Économie",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "4f258ece-5a4e-42df-979c-1e0dd1112ce6",
+      "enonce": "Qu’appelle-t-on diversification d’un portefeuille ?",
+      "reponse": "Répartir les investissements entre plusieurs actifs",
+      "choix": {
+        "a": "Investir tout son argent dans un seul actif",
+        "b": "Répartir les investissements entre plusieurs actifs",
+        "c": "Ne conserver que des espèces",
+        "d": "Emprunter pour chaque achat"
+      },
+      "theme": "Économie",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "0e2c9ecd-d985-4fee-803c-edc83d8331bd",
+      "enonce": "Que signifie le terme « chômage » au sens statistique courant ?",
+      "reponse": "Une personne sans emploi, disponible et en recherche active selon les critères retenus",
+      "choix": {
+        "a": "Toute personne qui ne travaille pas",
+        "b": "Une personne sans emploi, disponible et en recherche active selon les critères retenus",
+        "c": "Toute personne à la retraite",
+        "d": "Un salarié en congé"
+      },
+      "theme": "Économie",
+      "niveau_difficulte": 2,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "ba68c577-2ebd-4e51-ae33-7568fc80a5db",
+      "enonce": "Qu’est-ce qu’un monopole ?",
+      "reponse": "Un marché avec un seul offreur",
+      "choix": {
+        "a": "Un marché avec un seul offreur",
+        "b": "Un marché avec beaucoup d’offreurs identiques",
+        "c": "Un marché sans acheteur",
+        "d": "Un marché réservé aux associations"
+      },
+      "theme": "Économie",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    },
+    {
+      "id": "c8305616-1ae1-453e-96e6-3b5b012c5663",
+      "enonce": "Quel document présente les recettes et les dépenses prévues d’une organisation pour une période ?",
+      "reponse": "Un budget prévisionnel",
+      "choix": {
+        "a": "Un bilan carbone",
+        "b": "Un budget prévisionnel",
+        "c": "Un contrat de travail",
+        "d": "Un inventaire physique"
+      },
+      "theme": "Économie",
+      "niveau_difficulte": 1,
+      "derniere_utilisation": null
+    }
+  ],
   "soirees": [
     {
       "date": "2026-12-29",
@@ -101,6 +1696,160 @@
           "numero": 6,
           "est_a_miser": false,
           "est_eclaire": true,
+          "equipes_qualifiees_ids": [],
+          "questions_ids": [],
+          "scores": []
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "nb_manches": 3,
+      "nb_questions_par_manche": 5,
+      "en_cours": false,
+      "equipes": [
+        {
+          "id": "a7d5c86f-4de2-4d8b-a351-f9993063e28f",
+          "nom_soiree": "aa",
+          "nb_participants": 1,
+          "vainqueur_subsidiaire": false,
+          "capitaine_id": "69b064e4-5675-4c71-a945-9348610a14a0"
+        },
+        {
+          "id": "346939c2-e6e9-4152-aaec-d7ede00f5f00",
+          "nom_soiree": "BB",
+          "nb_participants": 1,
+          "vainqueur_subsidiaire": false,
+          "capitaine_id": "04b09232-9ff7-4aae-9c90-a30d5d5f17cf"
+        },
+        {
+          "id": "eefc08f3-b4e0-4d47-b3f7-cf9add0e2fb8",
+          "nom_soiree": "aa",
+          "nb_participants": 1,
+          "vainqueur_subsidiaire": false,
+          "capitaine_id": "9ae09885-9ac6-489f-93e3-02e06a7e0a9e"
+        },
+        {
+          "id": "5389d1b2-c0ce-47f2-bb91-d1c4c1d9edf7",
+          "nom_soiree": "bb",
+          "nb_participants": 1,
+          "vainqueur_subsidiaire": false,
+          "capitaine_id": "313e0004-80f6-4663-8aaf-ba991892e843"
+        }
+      ],
+      "manches": [
+        {
+          "numero": 1,
+          "est_a_miser": false,
+          "est_eclaire": false,
+          "equipes_qualifiees_ids": [],
+          "questions_ids": [
+            "fbb010c7-5553-4629-93bd-10e529758ccb",
+            "3233daad-d67a-4f17-9c56-0e62b8137ef0",
+            "98e56ec6-b82d-43e4-a889-66776d337972",
+            "f7fa732e-9e79-4247-b595-bbfa33bc8d73",
+            "0ba749cf-ae0a-4d39-ad5d-1f2898b3cf84"
+          ],
+          "scores": []
+        },
+        {
+          "numero": 2,
+          "est_a_miser": false,
+          "est_eclaire": false,
+          "equipes_qualifiees_ids": [],
+          "questions_ids": [],
+          "scores": []
+        },
+        {
+          "numero": 3,
+          "est_a_miser": false,
+          "est_eclaire": false,
+          "equipes_qualifiees_ids": [],
+          "questions_ids": [],
+          "scores": []
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "nb_manches": 3,
+      "nb_questions_par_manche": 5,
+      "en_cours": false,
+      "equipes": [
+        {
+          "id": "d2688935-9052-484c-8779-04bc01a3f6d3",
+          "nom_soiree": "mehane",
+          "nb_participants": 1,
+          "vainqueur_subsidiaire": false,
+          "capitaine_id": "e30af9fd-fb12-4845-8c95-1c7140e4958a"
+        },
+        {
+          "id": "a34439c4-699e-4a37-bbc3-e967b281dc7b",
+          "nom_soiree": "isma",
+          "nb_participants": 1,
+          "vainqueur_subsidiaire": false,
+          "capitaine_id": "3be849a5-261e-4ee3-abe8-5f428d614927"
+        }
+      ],
+      "manches": [
+        {
+          "numero": 1,
+          "est_a_miser": false,
+          "est_eclaire": false,
+          "equipes_qualifiees_ids": [],
+          "questions_ids": [
+            "11ec2692-f769-4a0c-aaff-e43aca3206ad",
+            "0c226d25-f002-44b7-b73f-8652add075a8",
+            "665fa0a7-2075-4969-abe1-d89e7f1c0426",
+            "9a8bf78f-57d9-46cc-855e-a0baf2253c13",
+            "aa139918-9ed8-42e3-a60d-20a21ab1e5ac"
+          ],
+          "scores": [
+            {
+              "equipe_id": "d2688935-9052-484c-8779-04bc01a3f6d3",
+              "points_base": 1,
+              "mise": 0,
+              "bonne_reponse_mise": true
+            },
+            {
+              "equipe_id": "a34439c4-699e-4a37-bbc3-e967b281dc7b",
+              "points_base": 1,
+              "mise": 0,
+              "bonne_reponse_mise": true
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "est_a_miser": false,
+          "est_eclaire": false,
+          "equipes_qualifiees_ids": [],
+          "questions_ids": [
+            "0c8e0d30-d4e2-41b9-8681-597bda0c7608",
+            "3cee1b5d-be9e-4f78-ae85-aa8ea802db88",
+            "93a3fc81-a5e2-4f39-8a5b-3d7fe169fc01",
+            "77fd77da-a0e8-44eb-a768-cf94b86934d3",
+            "98925847-a1c4-4925-bdd7-c7b9edaaceef"
+          ],
+          "scores": [
+            {
+              "equipe_id": "d2688935-9052-484c-8779-04bc01a3f6d3",
+              "points_base": 0,
+              "mise": 0,
+              "bonne_reponse_mise": true
+            },
+            {
+              "equipe_id": "a34439c4-699e-4a37-bbc3-e967b281dc7b",
+              "points_base": 0,
+              "mise": 0,
+              "bonne_reponse_mise": true
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "est_a_miser": false,
+          "est_eclaire": false,
           "equipes_qualifiees_ids": [],
           "questions_ids": [],
           "scores": []
