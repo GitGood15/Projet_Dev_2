@@ -499,12 +499,20 @@ class DemoQuizLayout(BoxLayout):
             self.__partie.terminer()
             self.__partie = None
             self.__sauvegarder_auto()
-            self.__notifier(f"Manche {numero} terminée : les points sont dans le classement.")
+            self.__notifier(self.__message_suite(self.__soiree_active()))
             self.__afficher_classement()
         except (ValueError, OSError) as erreur:
             self.__notifier(str(erreur), erreur=True)
 
-
+    @staticmethod
+    def __message_suite(soiree: SoireeQuiz) -> str:
+        """Dit quoi faire après l'enregistrement d'une manche."""
+        suivante = Partie.prochaine_manche(soiree)
+        if suivante is None:
+            return "Points enregistrés. Toutes les manches sont jouées : vous pouvez terminer l" \
+            "a soirée."
+        return f"Points enregistrés. La soirée continue avec la manche {suivante.numero}."
+    
     def __afficher_scores(self) -> None:
         self.__vider_contenu("SAISIR LES SCORES", "Scores")
         soiree = self.__soiree_active()
@@ -517,7 +525,20 @@ class DemoQuizLayout(BoxLayout):
             )
             return
 
-        manches = [str(manche.numero) for manche in soiree.manches]
+        if self.__partie and self.__partie.soiree is soiree and not self.__partie.manche.scores:
+            self.__contenu.add_widget(
+                etiquette(
+                    f"La manche {self.__partie.manche.numero} est en cours.\n"
+                    "Ses points s'enregistrent tout seuls avec « Terminer la manche ».",
+                    "19sp", TEXTE_DOUX,
+                )
+            )
+            bouton = self.__bouton_action("Reprendre la manche")
+            bouton.bind(on_press=lambda _: self.__afficher_jeu())
+            self.__contenu.add_widget(bouton)
+            return
+
+        manches = [f"Manche {manche.numero}" for manche in soiree.manches]
         selecteur = SelecteurJeu(text=manches[0], values=manches, size_hint_y=None, height=dp(50))
         self.__contenu.add_widget(
             etiquette("Choisissez la manche :", "17sp", TEXTE_DOUX, size_hint_y=None, height=dp(30))
@@ -532,7 +553,7 @@ class DemoQuizLayout(BoxLayout):
         def afficher_champs(_, numero_texte: str) -> None:
             grille_scores.clear_widgets()
             champs.clear()
-            numero = int(numero_texte)
+            numero = int(numero_texte.split()[-1])
             manche = soiree.obtenir_manche(numero)
             for equipe in soiree.equipes:
                 grille_scores.add_widget(
@@ -565,7 +586,7 @@ class DemoQuizLayout(BoxLayout):
 
         def enregistrer(_):
             try:
-                numero = int(selecteur.text)
+                numero = int(selecteur.text.split()[-1])
                 valeurs = []
                 for equipe in soiree.equipes:
                     manche = soiree.obtenir_manche(numero)
@@ -581,7 +602,7 @@ class DemoQuizLayout(BoxLayout):
                     soiree.enregistrer_score_equipe(equipe, numero, points)
                 self.__sauvegarder_auto()
                 self.__rafraichir_entete()
-                self.__notifier("Scores enregistrés. Le classement a été mis à jour.")
+                self.__notifier(self.__message_suite(soiree))
                 self.__afficher_classement()
             except (ValueError, OSError, KeyError, TypeError) as erreur:
                 self.__notifier(str(erreur), erreur=True)
