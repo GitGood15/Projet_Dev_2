@@ -207,6 +207,8 @@ class Cafe:
                         {
                             "numero": m.numero,
                             "est_a_miser": m.est_a_miser,
+                            "est_eclaire": m.est_eclaire,
+                            "equipes_qualifiees_ids": m.equipes_qualifiees_ids,
                             "questions_ids": [q.id for q in m.questions],
                             "scores": [
                                 {
@@ -289,7 +291,11 @@ class Cafe:
                     equipes_par_id[eq.id] = eq
 
             for m_data in s_data.get("manches", []):
-                manche = Manche(m_data["numero"], m_data["est_a_miser"])
+                manche = Manche(
+                    m_data["numero"], m_data["est_a_miser"],
+                    est_eclaire=m_data.get("est_eclaire", False),
+                    equipes_qualifiees_ids=m_data.get("equipes_qualifiees_ids", []),
+                )
                 soiree.ajouter_manche(manche)
                 for qid in m_data.get("questions_ids", []):
                     question = questions_par_id.get(qid)
@@ -298,7 +304,9 @@ class Cafe:
                 for sc_data in m_data.get("scores", []):
                     eq = equipes_par_id.get(sc_data["equipe_id"])
                     if eq is not None:
-                        if manche.est_a_miser:
+                        if manche.est_eclaire:
+                            manche.enregistrer_reponse_eclaire(eq, sc_data["bonne_reponse_mise"])
+                        elif manche.est_a_miser:
                             sc = manche.enregistrer_score(
                                 eq, 0, sc_data["mise"], sc_data["bonne_reponse_mise"]
                             )

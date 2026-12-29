@@ -1,0 +1,112 @@
+{
+  "nom": "Le Comptoir des Curieux",
+  "capitaines": [
+    {
+      "id": "53f9ef5a-e54b-4a04-84eb-1ab1be875658",
+      "nom": "a",
+      "prenom": "",
+      "telephone": "",
+      "points_soirees": [
+        18
+      ]
+    },
+    {
+      "id": "d2fc82a7-6ba5-4748-96af-af4129d23271",
+      "nom": "b",
+      "prenom": "B",
+      "telephone": "",
+      "points_soirees": [
+        20
+      ]
+    }
+  ],
+  "questions": [],
+  "soirees": [
+    {
+      "date": "2026-12-29",
+      "nb_manches": 6,
+      "nb_questions_par_manche": 8,
+      "en_cours": false,
+      "equipes": [
+        {
+          "id": "39806845-8ea7-4525-a8b1-45b9d90dede5",
+          "nom_soiree": "caca",
+          "nb_participants": 2,
+          "vainqueur_subsidiaire": false,
+          "capitaine_id": "53f9ef5a-e54b-4a04-84eb-1ab1be875658"
+        },
+        {
+          "id": "0021e58a-6625-481b-a9c2-a10474f9eac6",
+          "nom_soiree": "baba",
+          "nb_participants": 4,
+          "vainqueur_subsidiaire": false,
+          "capitaine_id": "d2fc82a7-6ba5-4748-96af-af4129d23271"
+        }
+      ],
+      "manches": [
+        {
+          "numero": 1,
+          "est_a_miser": false,
+          "est_eclaire": false,
+          "equipes_qualifiees_ids": [],
+          "questions_ids": [],
+          "scores": [
+            {
+              "equipe_id": "39806845-8ea7-4525-a8b1-45b9d90dede5",
+              "points_base": 1,
+              "mise": 0,
+              "bonne_reponse_mise": true
+            },
+            {
+              "equipe_id": "0021e58a-6625-481b-a9c2-a10474f9eac6",
+              "points_base": 2,
+              "mise": 0,
+              "bonne_reponse_mise": true
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "est_a_miser": true,
+          "est_eclaire": false,
+          "equipes_qualifiees_ids": [],
+          "questions_ids": [],
+          "scores": []
+        },
+        {
+          "numero": 3,
+          "est_a_miser": false,
+          "est_eclaire": false,
+          "equipes_qualifiees_ids": [],
+          "questions_ids": [],
+          "scores": []
+        },
+        {
+          "numero": 4,
+          "est_a_miser": false,
+          "est_eclaire": false,
+          "equipes_qualifiees_ids": [],
+          "questions_ids": [],
+          "scores": []
+        },
+        {
+          "numero": 5,
+          "est_a_miser": false,
+          "est_eclaire": false,
+          "equipes_qualifiees_ids": [],
+          "questions_ids": [],
+          "scores": []
+        },
+        {
+          "numero": 6,
+          "est_a_miser": false,
+          "est_eclaire": true,
+          "equipes_qualifiees_ids": [],
+          "questions_ids": [],
+          "scores": []
+        }
+      ]
+    }
+  ],
+  "championnats": []
+}

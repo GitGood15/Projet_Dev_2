@@ -22,7 +22,7 @@ class InterfaceCLI:
 		self.__charger_donnees_locales()
 
 	def __charger_donnees_locales(self) -> None:
-		if not os.path.isfile(self.__chemin_local):
+		if not os.path.isfile(self.__chemin_local) or os.path.getsize(self.__chemin_local) == 0:
 			return
 		try:
 			with open(self.__chemin_local, "r", encoding="utf-8") as fichier:
@@ -164,10 +164,12 @@ class InterfaceCLI:
 		nb_manches = self.__lire_entier("Nombre de manches [6] : ", minimum=1, defaut=6)
 		nb_questions = self.__lire_entier("Questions par manche [8] : ", minimum=1, defaut=8)
 		defaut_mise = min(6, nb_manches - 1) if nb_manches > 1 else 0
-		num_mise = self.__lire_entier(
-			f"Numéro de la manche à miser (0 = aucune, 1 à {max(1, nb_manches - 1)}) : ",
-			0, max(0, nb_manches - 1), defaut_mise,
-		)
+		num_mise = 0
+		if nb_manches > 1:
+			num_mise = self.__lire_entier(
+				f"Numéro de la manche à miser (0 = aucune, 1 à {nb_manches - 1}) : ",
+				0, nb_manches - 1, defaut_mise,
+			)
 		soiree = SoireeQuiz.creer_soiree(date.today(), nb_manches, nb_questions)
 		for numero in range(1, nb_manches + 1):
 			soiree.ajouter_manche(
@@ -195,7 +197,8 @@ class InterfaceCLI:
 		choix = input("Votre choix : ").strip()
 		if choix == "1":
 			for manche in soiree.manches:
-				print(f"Manche {manche.numero}{' (À MISER)' if manche.est_a_miser else ''}")
+				type_manche = " (ÉCLAIR)" if manche.est_eclaire else " (À MISER)" if manche.est_a_miser else ""
+				print(f"Manche {manche.numero}{type_manche}")
 			numero = self.__lire_entier("Numéro de manche : ", 1, soiree.nb_manches)
 			manche = next((m for m in soiree.manches if m.numero == numero), None)
 			if manche is None:
@@ -311,7 +314,7 @@ class InterfaceCLI:
 		self.__cafe.sauvegarder_etat_temporaire()
 		manche, qualifies = soiree.preparer_manche_eclaire()
 		self.__sauvegarder_auto()
-		print("\n--- MANCHE ÉCLAIRE ---")
+		print("\n--- MANCHE ÉCLAIR ---")
 		for numero, equipe in enumerate(qualifies, start=1):
 			print(f"Buzzer {numero} : {equipe.nom_soiree}")
 		for question in range(1, soiree.nb_questions_par_manche + 1):
@@ -319,7 +322,7 @@ class InterfaceCLI:
 			bloquees = set()
 			while len(bloquees) < len(qualifies):
 				index = self.__lire_entier(
-					"Buzzer gagnant (1/2/3, ou 0 pour passer) : ", 0, len(qualifies)
+					f"Buzzer gagnant (1 à {len(qualifies)}, ou 0 pour passer) : ", 0, len(qualifies)
 				)
 				if index == 0:
 					break
