@@ -14,6 +14,8 @@ from kivy.uix.widget import Widget
 from models.cafe import Cafe
 from models.manche import Manche
 from models.soiree_quiz import SoireeQuiz
+from services.importateur_questions import charger_questionnaire
+from services.partie import Partie
 
 from ui.style_jeu import (
     ARGENT, BRONZE, CORAIL, CORAIL_BORD, FOND, GRIS, GRIS_BORD, GRIS_CLAIR, JAUNE, NUIT, OR,
@@ -32,7 +34,9 @@ class DemoQuizLayout(BoxLayout):
         self.__onglet_actif = "Accueil"
         self.__boutons_nav: dict[str, BoutonJeu] = {}
 
+        self.__partie = None
         self.__charger_donnees_locales()
+        self.__charger_questions()
         self.__construire_interface()
         self.__afficher_accueil()
 
@@ -50,7 +54,18 @@ class DemoQuizLayout(BoxLayout):
         except (OSError, ValueError, KeyError, TypeError) as erreur:
             self.__message = f"Chargement local impossible : {erreur}"
             self.__message_erreur = True
-
+       
+    def __charger_questions(self) -> None:
+        if self.__cafe.questions or self.__message_erreur:
+            return
+        try:
+            self.__cafe.initialiser_banque(charger_questionnaire("questionnaire.json"))
+        except (OSError, ValueError, KeyError, TypeError) as erreur:
+            self.__message = f"Questions non chargées : {erreur}"
+            self.__message_erreur = True
+    
+    
+    
     def __sauvegarder_auto(self) -> None:
         dossier = os.path.dirname(self.__chemin_local)
         if dossier:
@@ -94,6 +109,7 @@ class DemoQuizLayout(BoxLayout):
             ("Accueil", self.__afficher_accueil),
             ("Créer soirée", self.__afficher_creation),
             ("Équipes", self.__afficher_equipes),
+            ("Jouer", self.__afficher_jeu),
             ("Scores", self.__afficher_scores),
             ("Classement", self.__afficher_classement),
             ("Terminer soirée", self.__afficher_fin_soiree),
@@ -339,6 +355,157 @@ class DemoQuizLayout(BoxLayout):
                 )
             scroll.add_widget(liste)
             self.__contenu.add_widget(scroll)
+
+    def __afficher_jeu(self) -> None:
+        soiree = self.__soiree_active()
+        if soiree is None or not soiree.equipes:
+            self.__vider_contenu("JOUER", "Jouer")
+            message = "Créez d'abord une soirée." if soiree is None else "Inscrivez d'abord au moins une équipe."
+            self.__contenu.add_widget(etiquette(message, "19sp", TEXTE_DOUX))
+            return
+
+        
+        if self.__partie and (self.__partie.soiree is not soiree or self.__partie.manche.scores):
+            self.__partie = None
+        if self.__partie:
+            self.__afficher_question()
+            return
+
+        self.__vider_contenu("JOUER", "Jouer")
+        manche = Partie.prochaine_manche(soiree)
+        if manche is None:
+            self.__contenu.add_widget(
+                etiquette("Plus aucune manche classique à jouer.", "19sp", TEXTE_DOUX)
+            )
+            bouton = self.__bouton_action("Voir le classement")
+            bouton.bind(on_press=lambda _: self.__afficher_classement())
+        else:
+            self.__contenu.add_widget(
+                etiquette(
+                    f"Manche {manche.numero} sur {soiree.nb_manches} · "
+                    f"{soiree.nb_questions_par_manche} questions · {len(soiree.equipes)} équipe(s)",
+                    "22sp", TEXTE_DOUX,
+                )
+            )
+            bouton = self.__bouton_action(f"Lancer la manche {manche.numero}", hauteur=72)
+            bouton.bind(on_press=lambda _: self.__lancer_manche(soiree, manche))
+        self.__contenu.add_widget(bouton)
+
+    def __lancer_manche(self, soiree: SoireeQuiz, manche: Manche) -> None:
+        """Crée la partie et affiche la première question."""
+        try:
+            self.__partie = Partie(soiree, manche, self.__cafe.questions)
+            self.__sauvegarder_auto()
+            self.__notifier(f"Manche {manche.numero} lancée.")
+            self.__afficher_question()
+        except (ValueError, OSError) as erreur:
+            self.__notifier(str(erreur), erreur=True)
+
+    def __afficher_question(self) -> None:
+        """Affiche la question, les choix, puis les équipes une fois la réponse montrée."""
+        partie = self.__partie
+        question = partie.question
+        self.__vider_contenu(
+            f"MANCHE {partie.manche.numero} · QUESTION {partie.numero_question}/{partie.nb_questions}", "Jouer"
+        )
+        self.__contenu.add_widget(
+            etiquette(question.enonce, "24sp", TEXTE, gras=True, size_hint_y=None, height=dp(70))
+        )
+        if question.choix:
+            self.__contenu.add_widget(self.__grille_choix(question, partie.reponse_visible))
+        elif partie.reponse_visible:
+            self.__contenu.add_widget(
+                etiquette(question.reponse, "24sp", VERT, gras=True, size_hint_y=None, height=dp(44))
+            )
+
+        if partie.reponse_visible:
+            self.__contenu.add_widget(
+                etiquette("Cliquez sur les équipes qui ont juste :", "17sp", JAUNE, gras=True,
+                          size_hint_y=None, height=dp(26))
+            )
+            self.__contenu.add_widget(self.__grille_equipes())
+        else:
+            self.__contenu.add_widget(Widget())
+        self.__contenu.add_widget(self.__boutons_question())
+
+    @staticmethod
+    def __grille_choix(question, reponse_visible: bool) -> GridLayout:
+        """Les 4 propositions ; la bonne devient verte quand la réponse est affichée."""
+        grille = GridLayout(cols=2, spacing=dp(10), size_hint_y=None, height=dp(114))
+        for lettre, texte in question.choix.items():
+            bonne = reponse_visible and texte == question.reponse
+            case = Panneau(
+                padding=[dp(16), dp(4), dp(16), dp(4)], rayon=14,
+                couleur_fond=list(VERT_FOND if bonne else NUIT),
+                couleur_bord=list(VERT if bonne else PANNEAU_BORD),
+            )
+            case.add_widget(etiquette(f"{lettre.upper()}.  {texte}", "18sp", TEXTE, gras=bonne, halign="left"))
+            grille.add_widget(case)
+        return grille
+
+    def __grille_equipes(self) -> ScrollView:
+        """Un bouton par équipe : vert = bonne réponse."""
+        partie = self.__partie
+        scroll = ScrollView()
+        grille = GridLayout(cols=3, spacing=dp(10), size_hint_y=None)
+        grille.bind(minimum_height=grille.setter("height"))
+
+        def peindre(bouton: BoutonJeu, equipe) -> None:
+            juste = partie.a_juste(equipe)
+            bouton.text = f"{equipe.nom_soiree} · {partie.points(equipe)} pt"
+            bouton.couleur = list(VERT if juste else VIOLET)
+            bouton.couleur_bord = list(VERT_FOND if juste else VIOLET_BORD)
+
+        def cliquer(bouton: BoutonJeu, equipe) -> None:
+            partie.basculer_equipe(equipe)
+            peindre(bouton, equipe)
+
+        for equipe in partie.soiree.equipes:
+            bouton = BoutonJeu(size_hint_y=None, height=dp(50), shorten=True)
+            peindre(bouton, equipe)
+            bouton.bind(on_press=lambda b, e=equipe: cliquer(b, e))
+            grille.add_widget(bouton)
+        scroll.add_widget(grille)
+        return scroll
+
+    def __boutons_question(self) -> BoxLayout:
+        """Les boutons du bas : précédente, afficher la réponse, suivante ou terminer."""
+        partie = self.__partie
+        ligne = BoxLayout(size_hint_y=None, height=dp(56), spacing=dp(14))
+        if partie.numero_question > 1:
+            precedente = self.__bouton_action("Précédente", hauteur=56, secondaire=True)
+            precedente.size_hint_x = 0.4
+            precedente.bind(on_press=lambda _: self.__changer_question(partie.question_precedente))
+            ligne.add_widget(precedente)
+
+        if not partie.reponse_visible:
+            texte, action = "Afficher la réponse", lambda: self.__changer_question(partie.reveler_reponse)
+        elif not partie.est_derniere_question:
+            texte, action = "Question suivante", lambda: self.__changer_question(partie.question_suivante)
+        else:
+            texte, action = "Terminer la manche", self.__terminer_manche
+        bouton = self.__bouton_action(texte, hauteur=56)
+        bouton.bind(on_press=lambda _: action())
+        ligne.add_widget(bouton)
+        return ligne
+
+    def __changer_question(self, action) -> None:
+        """Exécute l'action demandée puis redessine l'écran."""
+        action()
+        self.__afficher_question()
+
+    def __terminer_manche(self) -> None:
+        """Enregistre les points et montre le classement."""
+        try:
+            numero = self.__partie.manche.numero
+            self.__partie.terminer()
+            self.__partie = None
+            self.__sauvegarder_auto()
+            self.__notifier(f"Manche {numero} terminée : les points sont dans le classement.")
+            self.__afficher_classement()
+        except (ValueError, OSError) as erreur:
+            self.__notifier(str(erreur), erreur=True)
+
 
     def __afficher_scores(self) -> None:
         self.__vider_contenu("SAISIR LES SCORES", "Scores")
